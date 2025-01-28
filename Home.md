@@ -11,7 +11,7 @@ The purpose of this repo includes (but not limited to):
 * Github apparently really wants you to setup an SSH Key to authenticate
 * VSCode wants to do things it's own way, and setting things up outside of it may confuse VSCode, so be careful
 
-What I've done so far (in order)
+## What I've done so far (in order)
 * Set up a new repo in Github
 * Set up SSH
 * Do a clone of the repo on my machine
