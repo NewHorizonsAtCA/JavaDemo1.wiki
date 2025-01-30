@@ -1,6 +1,7 @@
 # Welcome to the JavaDemo1 wiki!
 
-![JavaDemo1 screen shot](https://github.com/user-attachments/assets/1b9a30ba-e0f1-4ebc-a398-cf54defeef29)
+![JavaDemo1 running](https://github.com/user-attachments/assets/4c30dcd2-533d-47c4-bc1a-2941ff6e77ae)
+![JavaDemo1 screen shot](https://github.com/user-attachments/assets/1b9a30ba-e0f1-4ebc-a398-cf54defeef29) 
 
 The purpose of this repo includes (but not limited to):
 
