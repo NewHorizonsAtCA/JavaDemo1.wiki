@@ -5,9 +5,9 @@ The purpose of this repo includes (but not limited to):
 * Demonstrate how to create a repo on both Github and on my local machine
 * Create Java project from Apache Netbeans 24
 * Show various programming aspects of a Java program including
-;* Do a Swing UI with some simple auto layout
-;* Do a REST call to get Camarillo Airport temperature from NOAA server
-;* Parse REST JSON response to extract temperature
+     * Do a Swing UI with some simple auto layout
+     * Do a REST call to get Camarillo Airport temperature from NOAA server
+     * Parse REST JSON response to extract temperature
 * Establish a workflow on my computer coding in Netbeans and configuration management using Git via the Terminal program in Linux
 
 ## What I've learned so far
