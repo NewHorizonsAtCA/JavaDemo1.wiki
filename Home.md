@@ -1,5 +1,7 @@
 # Welcome to the JavaDemo1 wiki!
 
+![JavaDemo1 screen shot](https://github.com/user-attachments/assets/1b9a30ba-e0f1-4ebc-a398-cf54defeef29)
+
 The purpose of this repo includes (but not limited to):
 
 * Demonstrate how to create a repo on both Github and on my local machine
